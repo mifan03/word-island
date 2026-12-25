@@ -1,5 +1,5 @@
-/* Word Island v1.14 service worker: cache the single-file shell for instant reopen */
-const CACHE = 'wi-shell-v114';
+/* Word Island v1.15 service worker: cache the single-file shell for instant reopen */
+const CACHE = 'wi-shell-v115';
 
 self.addEventListener('install', function(){
   self.skipWaiting();
